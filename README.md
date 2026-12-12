@@ -63,3 +63,9 @@ attribute. Until that is set, it tells visitors sign-up opens soon. It sends
 an `email` field and a hidden `_gotcha` field that catches spam bots, which
 suits Formspree and similar services. Paste the service's form address into
 `data-endpoint` and the form works.
+
+## Motion between and within pages
+
+- `assets/site.css` turns on page transitions, so pages fade into each other and the banner stays put. Browsers without support just load the page.
+- `assets/site.js` moves the banner painting a little slower than the page as you scroll. Add `<script src="../assets/site.js"></script>` before `</body>` on any page with a banner.
+- Both stop for visitors who ask their device for less motion.

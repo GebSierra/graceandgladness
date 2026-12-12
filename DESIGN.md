@@ -55,6 +55,7 @@ startup landing page.
 
 - Use the watercolour painting and art made in the same hand-painted style. No stock photos, no 3D renders, no gradients standing in for art, no AI sparkle or glow effects.
 - One picture per screen is enough. Let it bleed to the edges; do not frame it in a rounded card.
+- Exception: each Scripture Memory card shows a still from inside its own 3D world (`assets/worlds/`, 1000 by 400). Geb asked for this. Take it with the world's buttons hidden.
 - Never depict Christ.
 - Art with a white background sits on the paper colour with `mix-blend-mode: multiply`, so no white box shows.
 - Pictures that are only decoration get `alt=""` and `aria-hidden="true"`.
@@ -62,7 +63,7 @@ startup landing page.
 ## 8. Motion
 
 - Motion is slow, quiet and plays once. Nothing loops. Nothing bounces.
-- Allowed: the opening (the name rising letter by letter, then the panel lifting away), words fading in once, an arrow sliding a few pixels on hover, a menu preview fading in.
+- Allowed: pages fading into each other (`@view-transition` in `site.css`), the banner painting scrolling a little slower than the text (`assets/site.js`), the opening (the name rising letter by letter, then the panel lifting away), words fading in once, an arrow sliding a few pixels on hover, a menu preview fading in.
 - Every animation stops under `prefers-reduced-motion: reduce`.
 - Never make visitors wait more than about 2 seconds to read the page.
 

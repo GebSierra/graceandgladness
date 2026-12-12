@@ -150,3 +150,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--glad); outline-
 a:hover .more .arrow, a:focus-visible .more .arrow { transform: translateX(5px); }
 @media (prefers-reduced-motion: reduce) { .more .arrow { transition: none; } }
 h1, h2, h3 { text-wrap: balance; }
+
+/* ---------- Page transitions: pages fade into each other; the painted banner stays put ---------- */
+@view-transition { navigation: auto; }
+.banner { view-transition-name: banner; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
