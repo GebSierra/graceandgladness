@@ -62,10 +62,21 @@ startup landing page.
 
 ## 8. Motion
 
-- Motion is slow, quiet and plays once. Nothing loops. Nothing bounces.
-- Allowed: pages fading into each other (`@view-transition` in `site.css`), the banner painting scrolling a little slower than the text (`assets/site.js`), the opening (the name rising letter by letter, then the panel lifting away), words fading in once, an arrow sliding a few pixels on hover, a menu preview fading in.
+- Motion is slow and quiet. Nothing loops on its own. Nothing bounces.
+- Only the home page opening plays once per load. Other motion may run each time it is triggered, by hover, scroll or click.
+- Allowed: pages fading into each other (`@view-transition` in `site.css`), the banner painting scrolling a little slower than the text (`assets/site.js`), the opening (the name rising letter by letter, then the panel lifting away), words fading in once, an arrow sliding a few pixels on hover, a menu preview fading in, motion tied to scrolling (sections handing off to each other, steps drawing in as you scroll), and small feedback on hover, click and state change.
 - Every animation stops under `prefers-reduced-motion: reduce`.
 - Never make visitors wait more than about 2 seconds to read the page.
+
+## Planned: the Bible timeline page
+
+When the full Bible in Three Pictures timeline is built, use three things:
+
+- Section transitions: each section hands off to the next instead of just fading in.
+- Scroll animations: the timeline draws in step by step, tied to scroll progress.
+- Micro interactions: small feedback when a step is hovered, clicked or opened.
+
+Keep them within the rest of these rules.
 
 ## 9. Small crafted details (use these consistently)
 
